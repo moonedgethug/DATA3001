@@ -4,6 +4,8 @@
 
 This project studies whether historical drifter trajectories help predict future destinations. It preserves both research rounds: seven-/thirty-day transition models and iterative propagation, followed by five modelling steps focused on seven-day predictions in the southern Gulf Stream corridor.
 
+**Final report**  [English (DOCX)](report/DATA3001_Final_Report_EN.docx) · [中文 (DOCX)](report/DATA3001_Final_Report_CN.docx)
+
 ## Reproduce the project
 
 Supported platform: **Apple Silicon Mac with macOS 14 or later**. Some model implementations depend on Apple's development tools. Use the complete project folder, including its data and saved models.
@@ -24,7 +26,7 @@ Models use the fixed inputs from the original experiments. The notebook also pro
 - **Original results:** [results/reference/](results/reference/).
 - **New results:** each run creates a separate folder under [results/reproduced/](results/reproduced/).
 
-Methods and findings are described in the [final report](report/DATA3001_Final_Report_CN.docx). The Gaussian refit currently stops at its time-budget check; see the [reproduction notes](docs/reproduction_audit.md) for recorded checks and run limits.
+The Gaussian refit currently stops at its time-budget check; see the [reproduction notes](docs/reproduction_audit.md) for recorded checks and run limits.
 
 ## Project structure
 
@@ -83,7 +85,8 @@ work_place/
 │   ├── reference/                        # Recorded experiment results for comparison
 │   └── reproduced/                       # New outputs from each notebook run
 ├── report/
-│   ├── DATA3001_Final_Report_CN.docx      # Current Chinese report
+│   ├── DATA3001_Final_Report_EN.docx      # English final report
+│   ├── DATA3001_Final_Report_CN.docx      # Chinese report
 │   ├── figures/                          # Report figures
 │   └── presentation/                     # Website presentation
 ├── docs/                                 # Contracts, research records, and reproduction audit
